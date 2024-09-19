@@ -1,6 +1,14 @@
+> Imagen que haré en algún momento
+
+En este repositorio se indicará todo lo que hemos necesitado y realizado para construir nuestro robot móvil PIERO. Desde su diseño y construcción hasta su lógica y control. En esta página inicial se refleja la primera investigación básica que hemos hecho sobre los componentes y la programación en el IDE de Arduino y en Simulink.
+
+1. [Partes del robot](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki#partes-del-robot-piero)
+2. [Programación del IDE](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki#programaci%C3%B3n-ide-del-arduino-mega)
+3. [Programación en Simulink](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki#programaci%C3%B3n-del-arduino-mega-en-el-entorno-de-simulink)
+
 ## Partes del robot PIERO
 
-Para conocer los diferentes dispositivos que van a formar nuestro PIERO vamos a dividirlos en **sensores** y **actuadores**. Pero primeramente vamos a ver el controlador encargado de toda la lógica.
+Primero de todo vamos a conocer los diferentes componentes que formarán el robot. Para conocer los diferentes dispositivos de nuestro PIERO vamos a dividirlos en **sensores** y **actuadores**. Pero primeramente vamos a ver el controlador encargado de toda la lógica.
 
 ### Arduino ATmega 2560
 Este controlador Arduino será el encargado de dirigir al resto de dispositivos para que el PIERO se comporte de la manera que hemos programado.
@@ -41,13 +49,13 @@ El cableado es:
 	- Cable azul-positivo de la fuente de alimentación del codificador (+)(3,3-5V)
 	- Cable negro negativo de la fuente de alimentación del codificador (-)(3,3-5V)
 
-  > [Enlace para comprar los motores](https://es.aliexpress.com/item/1005001279982165.html?spm=a2g0o.order_list.order_list_main.122.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
+  > [Enlace de compra de los motores](https://es.aliexpress.com/item/1005001279982165.html?spm=a2g0o.order_list.order_list_main.122.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
 
 - **Led RGB:** Permitirá realizar diferentes señales visuales dependiendo de la situación. Es un led de accionamiento de cátodo común que se controla mediante entrada PWM, ajustando cada una de las tres entradas (R, G, B) se puede obtener cualquier color.
-  > [Enlace para comprar el Led RGB](https://es.aliexpress.com/item/1005005992633491.html?spm=a2g0o.order_list.order_list_main.138.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
+  > [Enlace de compra del Led RGB](https://es.aliexpress.com/item/1005005992633491.html?spm=a2g0o.order_list.order_list_main.138.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
 
 - **Driver L298N:** Nos permite regular la tensión que le llega en todo momento a los dos motores, para poder así controlar tanto la dirección de giro de cada uno de ellos como la velocidad.
-  > [Enlace para comprar el L298N](https://es.aliexpress.com/item/1005006208083845.html?spm=a2g0o.order_list.order_list_main.110.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
+  > [Enlace de compra del L298N](https://es.aliexpress.com/item/1005006208083845.html?spm=a2g0o.order_list.order_list_main.110.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
   
   > [Guía de uso](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/L298N%20Motor%20Driver.pdf)
 
