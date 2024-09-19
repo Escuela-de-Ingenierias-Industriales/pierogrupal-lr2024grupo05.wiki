@@ -7,7 +7,7 @@ Este controlador Arduino será el encargado de dirigir al resto de dispositivos 
 > [Enlace de compra de la ATmega 2560](https://es.aliexpress.com/item/4001027660428.html?spm=a2g0o.order_list.order_list_main.9.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
 
 Alguna información relevante para su programación y montaje esta contenida en los respectivos *datasheets*:
-> --Adjuntar los pdfs de la Arduino
+> [Datasheet](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/Arduino%20Mega%202560-datasheet.pdf) [Pinout](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/Arduino%20Mega%202560-pinout.pdf) [Schematic](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/Arduino%20Mega%202560-schematics.pdf)
 
 ### Sensores
 Para que nuestro robot pueda conocer parte del entorno y aspectos relevantes de sus componentes internos haremos uso de los diferentes sensores:
@@ -15,8 +15,12 @@ Para que nuestro robot pueda conocer parte del entorno y aspectos relevantes de 
 - **2 Sonar US-016:** Para poder medir a que distancia están los objetos que tiene en frente.
   > [Enlace de compra de los US-016](https://es.aliexpress.com/item/4000955640400.html?spm=a2g0o.order_list.order_list_main.44.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
 
+  > [Guía de uso](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/Arduino%20Mega%202560-schematics.pdf)
+
 - **2 Sensores de distancia laser VL53L0X:** Alternativa a los sensores anteriores donde también se usa el tiempo de vuelo, pero en este caso con un laser. Útil tener dos para entornos ruidosos o con mucha exposición de luz solar.
   > [Enlace de compra de los VL53L0X](https://es.aliexpress.com/item/1005006293224896.html?spm=a2g0o.order_list.order_list_main.15.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
+
+  > [Datasheet](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/Arduino%20Mega%202560-schematics.pdf)
 
 - **Voltímetro:** Para saber en todo momento la tensión de las baterías, y poder monitorizar su descarga.
   > [Enlace de compra del voltímetro](https://es.aliexpress.com/item/32922905194.html?spm=a2g0o.order_list.order_list_main.32.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
@@ -44,6 +48,8 @@ El cableado es:
 
 - **Driver L298N:** Nos permite regular la tensión que le llega en todo momento a los dos motores, para poder así controlar tanto la dirección de giro de cada uno de ellos como la velocidad.
   > [Enlace para comprar el L298N](https://es.aliexpress.com/item/1005006208083845.html?spm=a2g0o.order_list.order_list_main.110.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
+  
+  > [Guía de uso](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/L298N%20Motor%20Driver.pdf)
 
 
 ### Otros elementos
