@@ -1,3 +1,9 @@
+## Partes del robot PIERO
+Parte de Andrés
+
+## Programación IDE del Arduino MEGA
+Parte de Enrique
+
 ## Programación del Arduino MEGA en el entorno de Simulink
 En primer lugar, debemos de considerar que el bloque controlador de salida en Simulink, tiene alguna señal de entrada y la utiliza para realizar alguna actuación en el destino como escribir por un puerto cualquiera. El de entrada en cambio le llega algo de algún sensor y lo que hace es usarlo para hacer cálculos.
 
