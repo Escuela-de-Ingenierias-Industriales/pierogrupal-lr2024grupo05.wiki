@@ -15,11 +15,11 @@ Para crear las funciones en Simulink, vamos a usar un bloque llamado S-Function 
 Para configurar la inicialización, se deben de estableces los estados continuos y discretos, así como el tiempo de muestreo y el modo (continuo o discreto). Posteriormente, debemos de colocar la condición inicial que para el estado discreto, es 0. Es importante incluir la función pinMode que es la que al ejecutar sobre el Arduino va a hacer que se inicialicen los pines que vayamos a usar, ya que de no incluirla, cuando trabajemos en Simulink todo va a ir bien, pero al cargarlo sobre la placa, los pines no se van a inicializar.
 
 En cuanto a las librerías a incluir, se debe de colocar siempre:
-``
+```
 ifndef MATLAB_MEX_FILE
 include <Arduino.h>
 endif
-``
+```
 
 Ya que de lo contrario no vamos a poder usar funciones como pinmode o digitalWrite. Aunque resulte sorprendente, lo que se coloque en este panel de librerías no va a acabar en ninguna función, por lo que se va a ubicar al principio de todo, es por eso que es el lugar más recomendable para definir las variables globales, pero no es recomendable usarlas.
 
