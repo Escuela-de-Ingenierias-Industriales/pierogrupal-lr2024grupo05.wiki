@@ -28,7 +28,7 @@ Para que nuestro robot pueda conocer parte del entorno y aspectos relevantes de 
 - **2 Sensores de distancia laser VL53L0X:** Alternativa a los sensores anteriores donde también se usa el tiempo de vuelo, pero en este caso con un laser. Útil tener dos para entornos ruidosos o con mucha exposición de luz solar.
   > [Enlace de compra de los VL53L0X](https://es.aliexpress.com/item/1005006293224896.html?spm=a2g0o.order_list.order_list_main.15.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
 
-  > [Datasheet](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/Arduino%20Mega%202560-schematics.pdf)
+  > [Datasheet](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/blob/master/Datasheets/Sensor%20laser%20VL53L0X-datasheet.pdf)
 
 - **Voltímetro:** Para saber en todo momento la tensión de las baterías, y poder monitorizar su descarga.
   > [Enlace de compra del voltímetro](https://es.aliexpress.com/item/32922905194.html?spm=a2g0o.order_list.order_list_main.32.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
