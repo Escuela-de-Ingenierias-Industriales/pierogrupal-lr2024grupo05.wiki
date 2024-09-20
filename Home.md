@@ -6,7 +6,7 @@ En este repositorio se indicará todo lo que hemos necesitado y realizado para c
 2. [Programación del IDE](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki#programaci%C3%B3n-ide-del-arduino-mega)
 3. [Programación en Simulink](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki#programaci%C3%B3n-del-arduino-mega-en-el-entorno-de-simulink)
 
-## Partes del robot PIERO
+# Partes del robot PIERO
 
 Primero de todo vamos a conocer los diferentes componentes que formarán el robot. Para conocer los diferentes dispositivos de nuestro PIERO vamos a dividirlos en **sensores** y **actuadores**. Pero primeramente vamos a ver el controlador encargado de toda la lógica.
 
@@ -69,10 +69,101 @@ Por último, para completar la lista de todo lo que se usará en este proyecto, 
 - **Interruptor ON-ON:** Por último para encender y apagar el robot se usará un interruptor ON-ON de tres pines.
   > [Enlace para comprar el interruptor](https://es.aliexpress.com/item/4000413987958.html?spm=a2g0o.order_list.order_list_main.210.5ec4194d6XHKfr&gatewayAdapt=glo2esp)
 
-## Programación IDE del Arduino MEGA
-Parte de Enrique
+# Programación IDE del Arduino MEGA
 
-## Programación del Arduino MEGA en el entorno de Simulink
+En este apartado se irá tratando la programación del Arduino MEGA conforme vayamos realizando las diferentes funcionalidades de nuestro robot PIERO. Por tanto, partiremos de un boceto de código donde tendremos los comandos más comunes del lDE de Arduino, para usarlo como 'chuleta' y así arrancar con la programación lo más rápidamente posible, hasta haber obtenido la programación al completo de cada uno de los sensores y funcionalidades del robot, así como el control de interrupciones del mismo.
+
+## Comandos básicos para programar en Arduino
+```
+// DECLARACIÓN DE VARIABLES GLOBALES: Podemos observar cómo se declaran algunos tipos de variables muy comunes que utilizaremos
+int entero = 100;
+float Tension;
+String operador = "+";
+
+// FUNCIÓN QUE VIENE POR DEFECTO Y DONDE INICIALIZAREMOS PINES Y HARDWARE DEL ARDUINO
+void setup()
+{
+ Serial.begin(9600);  // Inicializamos el monitor serie del Arduino para poder visualizar información (Baudios)
+ pinMode(7,OUTPUT);   // Comando importantísimo. Declaramos el pin 7 del Arduino como pin de Salida
+ pinMOde(8,INPUT);    // Declaramos el pin 8 del Arduino como pin de Entrada
+}
+
+// FUNCIÓN QUE VIENE POR DEFECTO Y DONDE CREAREMOS TODO EL CÓDIGO NECESARIO
+void loop()
+{
+
+// IMPORTANTE: Cuando leemos información Arduino tiene una resolución de 10 bits, sin embargo, para escribir contamos solo con 8 bits
+ 
+// Comandos analógicos
+ analogWrite(3,100);  // Primero escribirmos en el pin 3 un valor de 100 (Recordamos que para escribir podemos mandar valores de 0 a 255)
+ TensionAnalogica = analogRead(3);  // Almacenamos en la variable TensionAnalogica el valor analógico leído en el pin 3
+ Serial.print("El valor de la tensión medida es: ");  // Mostramos por el monitor serie el texto
+ Serial.print(TensionAnalogica);
+ delay(100)  // Metemos un retardo en milisegundos
+ 
+// Comandos digitales
+ digitalWrite(3,HIGH);  // Le mandamos un 1 al pin digital 3
+ delay(100);
+ digitalWrite(3,LOW);   // Le mandamos un 0 al pin digital 3
+ delay(100); 
+}
+```
+## Control de Interrupciones
+```
+// LOS PINES DIGITALES PARA EL ARDUINO MEGA Y MEGA2560 DISPONIBLES PARA EL USO DE INTERRUPCIONES SON 2, 3, 18, 19, 20, 21 
+
+int ledPin = 3;
+int buttonPin = 2;
+
+// Variables Globales
+int toggleState;
+int lastButtonState = 1;
+long unsigned int lastPress;
+volatile int buttonFlag;
+int debounceTime = 20;
+
+
+void setup() {
+
+  pinMode(ledPin,OUTPUT);
+  PINmODE(buttonPin,INPUT_PULLUP);
+
+  // La interrupción se activará cuando se cumpla el primer parámetro.
+  // El segundo parámetro es la función que ejecutará una vez se active la interrupción 
+  // (debe ser una función muy corta porque el programa estará bloqueado mientras tanto).
+  // El tercer parámetro es el momento en el cual se ejecutará la acción, en este caso con CHANGE 
+  // significa con cualquier cambio de valor del flanco, tanto ascendente como descendente (LOW, RISING, FALLING CHANGE).
+  
+ attachInterrupt(digitalPinToInterrupt(buttonPin),ISR_button,CHANGE);
+}
+
+void loop() {
+
+  if((millis() - lastPress) > debounceTime && buttonFlag)
+  {
+    lastPress = millis();   // Update lastPress
+    if (digitalRead(buttonPin) == 0 && lastButtonState == 1)    // If button is pressed and was released last change
+    {
+      toggleState =! toggleState;   // Toggle the led state (Toggle = Conmutar)
+      digitalWrite(ledPin,toggleState);
+      lastButtonState = 0;  // Record the lastButtonState
+    };
+    else if (digitalRead(buttonPin) == 1 && lastButtonState == 0)
+    {
+      lastButtonState = 1;  // Record the lastButtonState
+    }
+    buttonFlag = 0;
+  }
+}
+
+// ISR = Interruption Service Routine
+void ISR_button(
+  {
+    buttonFlag = 1;
+  }
+```
+
+# Programación del Arduino MEGA en el entorno de Simulink
 En primer lugar, debemos de considerar que el bloque controlador de salida en Simulink, tiene alguna señal de entrada y la utiliza para realizar alguna actuación en el destino como escribir por un puerto cualquiera. El de entrada en cambio le llega algo de algún sensor y lo que hace es usarlo para hacer cálculos.
 
 Con Simulink, vamos a poder ejecutar los modelos de dos formas, por un lado simulándolos que se ejecutan en nuestro ordenador o podemos ejecutarlo en lo que es la placa que conectemos y con la que vamos a controlar el robot.
