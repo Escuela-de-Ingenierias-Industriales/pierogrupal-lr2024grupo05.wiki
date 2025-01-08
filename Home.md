@@ -8,7 +8,7 @@ Aún así, para agrupar los tres proyectos en este mismo repositorio, hemos opta
 > [Proyecto de Manuel](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/tree/Manuel)
 
 # ¿Cómo funciona esta wiki?
-Como cada uno tiene su proyecto explicado a detalle en su wiki individual en esta wiki únicamente realizaremos un resumen de lo más destacable de cada proyecto (además de la primera tarea que hicimos grupalmente). Adjuntando cuando sea pertinente enlaces a la individual.
+Como cada uno tiene su proyecto explicado a detalle en su wiki individual. En esta wiki únicamente realizaremos un resumen de lo más destacable de cada proyecto (además de la primera tarea que hicimos grupalmente). Adjuntando cuando sea pertinente enlaces a la individual.
 
 Antes de nada, dejar los enlaces de las tres wikis para el caso en el que se quiera ver todo más a detalle.
 > [Wiki individual de Enrique](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-EnriqueGF10)
