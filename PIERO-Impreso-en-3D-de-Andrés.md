@@ -9,9 +9,9 @@ En estas páginas va a ir un resumen de lo más importante del proyecto. Centrá
    1. [Componentes](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/PIERO-Impreso-en-3D-de-Andr%C3%A9s#componentes)
    2. [Conexiones](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/PIERO-Impreso-en-3D-de-Andr%C3%A9s#conexiones)
 3. [Programación del PIERO](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/PIERO-Impreso-en-3D-de-Andr%C3%A9s#programaci%C3%B3n-del-piero)
-   1. [Pure Pursuit]()
-   2. [Evitar Obstáculos]()
-   3. [Vídeo]()
+   1. [Pure Pursuit](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/PIERO-Impreso-en-3D-de-Andr%C3%A9s#pure-pursuit)
+   2. [Evitar Obstáculos](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/PIERO-Impreso-en-3D-de-Andr%C3%A9s#evitar-obst%C3%A1culos)
+   3. [Vídeo](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/PIERO-Impreso-en-3D-de-Andr%C3%A9s#v%C3%ADdeo)
 
 # Diseño del PIERO
 Para empezar a hablar del robot, vamos a comentar lo primero que se ve. Uno de los elementos más importantes de mi PIERO es su diseño.
