@@ -19,7 +19,7 @@ Antes de nada, dejar los enlaces de las tres wikis para el caso en el que se qui
 
 Y aquí el índice propiamente dicho de esta wiki.
 
-* [Enlace a la realización de la primera tarea](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/Primera-Tarea)
+* [Primera tarea grupal](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/Primera-Tarea)
 * [Enlace a la explicación del branch de Enrique](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/Branch-Enrique)
 * [Enlace a la explicación del branch de Andrés](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/Branch-Andr%C3%A9s)
 * [Enlace a la explicación del branch de Manuel](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/Branch-Manuel)
