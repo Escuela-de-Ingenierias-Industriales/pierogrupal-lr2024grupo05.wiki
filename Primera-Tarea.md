@@ -1,8 +1,8 @@
 En este repositorio se indicará todo lo que hemos necesitado y realizado para construir nuestro robot móvil PIERO. Desde su diseño y construcción hasta su lógica y control. En esta página inicial se refleja la primera investigación básica que hemos hecho sobre los componentes y la programación en el IDE de Arduino y en Simulink.
 
-1. [Partes del robot](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki#partes-del-robot-piero)
-2. [Programación del IDE](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki#programaci%C3%B3n-ide-del-arduino-mega)
-3. [Programación en Simulink](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki#programaci%C3%B3n-del-arduino-mega-en-el-entorno-de-simulink)
+1. [Partes del robot](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/Primera-Tarea#partes-del-robot-piero)
+2. [Programación del IDE](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/Primera-Tarea#programaci%C3%B3n-ide-del-arduino-mega)
+3. [Programación en Simulink](https://github.com/Escuela-de-Ingenierias-Industriales/pierogrupal-lr2024grupo05/wiki/Primera-Tarea#programaci%C3%B3n-del-arduino-mega-en-el-entorno-de-simulink)
 
 # Partes del robot PIERO
 
