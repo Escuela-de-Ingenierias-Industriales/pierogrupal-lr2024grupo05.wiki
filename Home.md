@@ -15,7 +15,7 @@ Antes de nada, dejar los enlaces de las tres wikis para el caso en el que se qui
 
 > [Wiki individual de Andrés](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki)
 
-> [Wiki individual de Manuel]
+> [Wiki individual de Manuel](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-Manuel290403/wiki)
 
 Y aquí el índice propiamente dicho de esta wiki.
 
