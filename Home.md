@@ -11,7 +11,7 @@ Aún así, para agrupar los tres proyectos en este mismo repositorio, hemos opta
 Como cada uno tiene su proyecto explicado a detalle en su wiki individual en esta wiki únicamente realizaremos un resumen de lo más destacable de cada proyecto (además de la primera tarea que hicimos grupalmente). Adjuntando cuando sea pertinente enlaces a la individual.
 
 Antes de nada, dejar los enlaces de las tres wikis para el caso en el que se quiera ver todo más a detalle.
-> [Wiki individual de Enrique]
+> [Wiki individual de Enrique](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-EnriqueGF10)
 
 > [Wiki individual de Andrés](https://github.com/Escuela-de-Ingenierias-Industriales/Seguimiento_Individual-010000010100011101010000/wiki)
 
