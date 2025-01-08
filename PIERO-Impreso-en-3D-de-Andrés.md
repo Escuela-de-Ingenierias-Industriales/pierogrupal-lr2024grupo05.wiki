@@ -164,7 +164,7 @@ Ya lo único que faltaría sería que el robot detecte si hay algún obstáculo 
 
 El flujo en cuestión lo único que haría es comprobar la medida de los sensores. Si esta es inferior a un mínimo, se cambia la señal de control y se asigna una velocidad lineal y angular para girar al PIERO en dirección opuesta al obstáculo.
 
-![Flujo Obstáculos](https://github.com/user-attachments/assets/6f1ec716-b147-471c-8c1f-d7354cb620ff)
+![Flujo Obstáculos](https://github.com/user-attachments/assets/5b0d6d19-48b3-490d-89c1-3874d74dc00a)
 
 Pese a tener tres láseres y dos sónares, en esta primera versión únicamente se han usado los láseres, ya que estos dan menos problemas que los sónares. Pero la idea es usar las cinco medidas para obtener una evasión de obstáculos mejor. Además, también está la posibilidad de usar la información de la pose para la lógica de evitar obstáculos, aunque en este flujo no se haya usado.
 
